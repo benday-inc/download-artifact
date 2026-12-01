@@ -4,7 +4,7 @@ import * as fs from 'fs'
 import * as os from 'os'
 import AdmZip, * as zip from 'adm-zip'
 
-const TEST_RUN_ID = '29527021628'
+const TEST_RUN_ID = '46732399978'
 
 // shows how the runner will run a javascript action with env / stdout protocol
 

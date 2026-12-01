@@ -10,7 +10,7 @@ env:
   ACTIONS_RUNNER_DEBUG: true
   MYGITHUBTOKEN: '${{ secrets.PAT_WITH_GOOD_PERMISSIONS }}'  
   DEBUG: 'axios'
-  RUN_ID: '29527021628'
+  RUN_ID: '46732399978'
 
 jobs:
   release:
@@ -19,10 +19,10 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - name: Set up Node.js
-        uses: actions/setup-node@v6
+        uses: actions/setup-node@v7
         with:
           node-version: '24'
           cache: 'npm'
